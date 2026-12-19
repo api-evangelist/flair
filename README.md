@@ -66,15 +66,42 @@
 
 Flair.ai provides an AI-powered platform for creating studio-quality product photos, videos, and marketing assets in seconds. Users can generate realistic e‑commerce images, edit product photos, and produce AI‑enhanced videos without a photoshoot. The service offers bulk content generation, on‑model photography, and AI‑driven marketing tools for brands and retailers, with free trials and tiered pricing plans.
 
-**Areas:** AI product photography · Brand asset management · API · Human model generation · Advertising creative
+**Areas:** AI product photography · Brand asset management · Human model generation · Advertising creative · E-commerce
 
 ## Flair.ai on APIs.io
 
 Everything profiled for Flair.ai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/flair/](https://apis.io/providers/flair/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Flair.ai API](https://apis.io/apis/flair/flair-api/) — Flair.ai API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-18); not the provider's own document.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [PostApiV1AgentsDeleteResponse](https://apis.io/schemas/flair/flair-post-api-v1-agents-delete-response/)
+- [PostApiV1AgentsGetResponse](https://apis.io/schemas/flair/flair-post-api-v1-agents-get-response/)
+- [PostApiV1AgentsInterruptResponse](https://apis.io/schemas/flair/flair-post-api-v1-agents-interrupt-response/)
+- [PostApiV1AgentsListResponse](https://apis.io/schemas/flair/flair-post-api-v1-agents-list-response/)
+- [PostApiV1AgentsResponse](https://apis.io/schemas/flair/flair-post-api-v1-agents-response/)
+- [PostApiV1AgentsTurnsResponse](https://apis.io/schemas/flair/flair-post-api-v1-agents-turns-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Flair Context](https://apis.io/jsonld/flair/flair-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Flair.ai API Rules](https://apis.io/rules/flair/flair-rules/)
 
 #### Security (1)
 
@@ -99,16 +126,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 11.6** — emerging · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 11.3** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.2 |
+| Discoverability | 39.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 2.4 |
-| Access clarity | 40.0 |
+| Access clarity | 42.6 |
 
 **Agent readiness 3.0** — human-only
 
